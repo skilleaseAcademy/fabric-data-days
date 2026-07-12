@@ -1,0 +1,21 @@
+product_id,product_name,category,list_price,supplier,active
+P-1001,Aurora Wireless Headphones,Electronics > Audio,149.99,Nimbus Supply Co,TRUE
+P-1002,Volt USB-C Charging Hub,Electronics > Accessories,59.99,Nimbus Supply Co,TRUE
+P-1003,Trailblazer Hiking Backpack 45L,Outdoor > Packs,129.00,Summit Gear Ltd,TRUE
+P-1004,Cascade Insulated Bottle 1L,Outdoor > Hydration,USD 34.50,Summit Gear Ltd,TRUE
+P-1005,Lumen Smart Desk Lamp,Home > Lighting,89.99,BrightWorks,TRUE
+P-1006,Nest Ergonomic Office Chair,Home > Furniture,349.00,BrightWorks,TRUE
+P-1007,Pulse Fitness Tracker Band,Electronics > Wearables,USD 99.00,Nimbus Supply Co,TRUE
+P-1008,Summit Camping Stove Duo,Outdoor > Cooking,74.25,Summit Gear Ltd,TRUE
+P-1009,Drift Noise-Cancelling Earbuds,Electronics > Audio,119.99,Nimbus Supply Co,TRUE
+P-1010,Atlas Laptop Stand,Electronics > Accessories,45.00,BrightWorks,TRUE
+P-1011,Ridge Trekking Poles (Pair),Outdoor > Hiking,64.99,Summit Gear Ltd,TRUE
+P-1012,Glow LED Strip Kit 5m,Home > Lighting,29.99,BrightWorks,TRUE
+P-1013,,Electronics > Audio,199.99,Nimbus Supply Co,FALSE
+P-1014,Harbor Standing Desk 140cm,Home > Furniture,USD 499.00,BrightWorks,TRUE
+P-1015,Peak Down Sleeping Bag -5C,Outdoor > Sleep,189.00,Summit Gear Ltd,TRUE
+P-1016,Echo Bluetooth Speaker Mini,Electronics > Audio,39.99,Nimbus Supply Co,TRUE
+P-1017,,Outdoor > Packs,89.00,Summit Gear Ltd,FALSE
+P-1018,Terra Yoga Mat Pro 6mm,Home > Fitness,54.00,BrightWorks,TRUE
+P-1019,Nova 4K Webcam,Electronics > Accessories,129.99,Nimbus Supply Co,TRUE
+P-1020,Basecamp 4-Person Tent,Outdoor > Shelter,299.00,Summit Gear Ltd,TRUE
