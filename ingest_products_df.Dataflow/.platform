@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ingest_products_df"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c2b4721a-186e-8ca5-487f-3a384c86caf9"
+  }
+}
